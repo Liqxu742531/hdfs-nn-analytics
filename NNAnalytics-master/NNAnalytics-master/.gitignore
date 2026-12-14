@@ -1,0 +1,15 @@
+# Created by .ignore support plugin (hsz.mobi)
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+.gradle/
+build/
+*.sh
+*.ptx
+*.DS_Store
+*.ipr
+*.iws
+out/
+target/

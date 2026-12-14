@@ -1,0 +1,25 @@
+# ---- 构建产物 ----
+build/
+target/
+out/
+.gradle/
+*.class
+
+# ---- 打包/分发包（体积过大，不入库）----
+*.rpm
+*.deb
+*.tar.gz
+*.zip
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ---- 系统与临时文件 ----
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+*.log
